@@ -10,7 +10,7 @@ Mis soluciones a los puzzles de [Advent of Code 2026](https://adventofcode.com/2
 | 2   | Fulminating Farmland |  ✅  |  ✅  |
 | 3   | Foggy Forest         |  ✅  |  ✅  |
 | 4   | Perilous Pier        |  ✅  |  ✅  |
-| 5   | Rhythmic Factory     |  🚧  |      |
+| 5   | Rhythmic Factory     |  ✅  |  ✅  |
 
 ## Estructura
 
