@@ -19,13 +19,12 @@ Cada día tiene una carpeta, y dentro una subcarpeta por cada estrella (parte de
 ```
 day_N/
 ├── star_1/
-│   ├── subject.txt    # enunciado de la parte 1
-│   ├── test.txt       # entrada de ejemplo del enunciado
-│   ├── input.txt      # entrada personal del puzzle
-│   └── solution.py    # solución
+│   └── solution.py
 └── star_2/
-    └── ...            # misma estructura para la parte 2
+    └── solution.py
 ```
+
+Los enunciados y las entradas no están incluidos: Advent of Code pide no publicarlos.
 
 ## Requisitos
 
@@ -34,11 +33,8 @@ day_N/
 
 ## Uso
 
-Cada solución recibe como argumento la ruta del archivo de entrada y escribe el resultado por la salida estándar:
+Descarga tu entrada desde la página del día en [adventofcode.com](https://adventofcode.com/2026) y pásala como argumento. Cada solución escribe el resultado por la salida estándar:
 
 ```bash
-python3 day_1/star_1/solution.py day_1/star_1/test.txt    # comprobar con el ejemplo
-python3 day_1/star_1/solution.py day_1/star_1/input.txt   # resolver con la entrada real
+python3 day_1/star_1/solution.py input.txt
 ```
-
-Lo habitual es ejecutar primero con `test.txt` y comparar con el resultado de ejemplo que da el enunciado antes de probar con `input.txt`.
